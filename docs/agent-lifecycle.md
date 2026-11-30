@@ -1,8 +1,10 @@
 # Agent Lifecycle & World Presence
 
-> 状态：Proposal · 2026-11-30  
+> 状态：部分实现 · 2026-11-30  
 > 范围：Buddy-Brain、Buddy-Mod、buddy-mineflayer、Brain UI  
 > 目标：Agent 身份归 Brain；身体归世界；会话是临时的；记忆按 root / world / session 分层。
+>
+> 已实现：world binding、world memory、world conversation、world todo；旧 root 里的 `type: world` 笔记在首次进入时迁移到当前 world，legacy root transcript 在第一次 world session 导入一次。
 
 ## 1. 一句话
 
