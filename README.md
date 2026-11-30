@@ -73,6 +73,7 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 | [Repository map](docs/repositories.md) | 每个仓库负责什么、边界在哪 |
 | [FAQ](docs/faq.md) | 常见问题与安全边界 |
 | [Media](docs/media.md) | banner、架构视频、logo、人物卡 |
+| [Plan](https://github.com/Buddy-MC/Buddy-Brain/blob/main/plan/README.md) | M0–M12 阶段计划、状态与验收 |
 | [Roadmap](ROADMAP.md) | 当前 / 下一步 / 以后 |
 | [Contributing](CONTRIBUTING.md) | 改动该去哪个仓库、协议与测试要求 |
 | [Security](SECURITY.md) | MSP 默认无认证、密钥与漏洞报告 |
