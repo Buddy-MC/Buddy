@@ -5,7 +5,8 @@ textures, fonts, icons or logos are used.
 
 - `banner.png` — 1600×600 README banner
 - `social-preview.png` — 1280×640 GitHub social preview
-- `icon.png` — 512×512 organization/product icon
+- `icon.png` — 1024×1024 organization/product icon (illustrated Buddy frame,
+  cropped and keyed to transparency)
 - `preview.png` — real console screenshot from the Buddy-Brain repo
 
 The banner uses the same four-block mark and palette as
