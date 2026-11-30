@@ -1,12 +1,30 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Buddy — Minecraft companion runtime" />
-</p>
-
 <h3 align="center">Minecraft 同伴的「身体」与「大脑」</h3>
 
 <p align="center">
   <b>外部大脑 · MSP/TCP · 事件驱动 · 像素控制台</b><br/>
   <sub>Buddy-MC organization · Minecraft 1.21.1 / NeoForge</sub>
+</p>
+
+<p align="center">
+  <img src="assets/banner.png" alt="Buddy — Your Blocky Companions" width="720" />
+</p>
+
+<p align="center">
+  <a href="#"><img alt="status" src="https://img.shields.io/badge/status-active-36d6d0?style=flat-square"></a>
+  <a href="#"><img alt="minecraft" src="https://img.shields.io/badge/Minecraft-1.21.1-3C8527?style=flat-square&logo=minecraft&logoColor=white"></a>
+  <a href="#"><img alt="neoforge" src="https://img.shields.io/badge/NeoForge-21.1.x-F16436?style=flat-square"></a>
+  <a href="https://github.com/Buddy-MC/Buddy-Brain"><img alt="brain" src="https://img.shields.io/badge/brain-TypeScript%20%2F%20Node%2024-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/Buddy-MC/Buddy-Brain"><img alt="ui" src="https://img.shields.io/badge/UI-React%2019%20%2B%20Tauri%202-61DAFB?style=flat-square&logo=react&logoColor=white"></a>
+  <a href="#架构"><img alt="msp" src="https://img.shields.io/badge/protocol-MSP%20%2F%20TCP%208766-36d6d0?style=flat-square"></a>
+  <a href="https://github.com/Buddy-MC/MAPS-spec"><img alt="maps" src="https://img.shields.io/badge/MAPS-Draft%200.1-8957e5?style=flat-square"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-LGPL--3.0--only-2ea44f?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Buddy-MC/Buddy"><img alt="last commit" src="https://img.shields.io/github/last-commit/Buddy-MC/Buddy?style=flat-square&label=last%20commit"></a>
+  <a href="https://github.com/Buddy-MC/Buddy/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/Buddy-MC/Buddy?style=flat-square"></a>
+  <a href="https://github.com/Buddy-MC/Buddy/issues"><img alt="issues" src="https://img.shields.io/github/issues/Buddy-MC/Buddy?style=flat-square"></a>
+  <a href="https://github.com/Buddy-MC/Buddy/network/members"><img alt="forks" src="https://img.shields.io/github/forks/Buddy-MC/Buddy?style=flat-square"></a>
 </p>
 
 <p align="center">
