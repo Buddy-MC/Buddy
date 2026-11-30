@@ -50,6 +50,7 @@ Buddy-Mod 是 **body-only**：没有内置 LLM、API key、provider UI 或 MCP s
 
 ## 相关文档
 
+- [Agent lifecycle](agent-lifecycle.md)
 - [Quickstart](quickstart.md)
 - [仓库地图](repositories.md)
 - [FAQ](faq.md)

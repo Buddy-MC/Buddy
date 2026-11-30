@@ -68,6 +68,7 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 | 文档 | 内容 |
 |---|---|
 | [Architecture](docs/architecture.md) | Brain / Hands、MSP、session、endpoint 与 companion |
+| [Agent lifecycle](docs/agent-lifecycle.md) | Agent / World / Session 分层、playerdata、进入与退出 |
 | [Quickstart](docs/quickstart.md) | demo、真实 Minecraft、mineflayer 三种启动方式 |
 | [Repository map](docs/repositories.md) | 每个仓库负责什么、边界在哪 |
 | [FAQ](docs/faq.md) | 常见问题与安全边界 |
