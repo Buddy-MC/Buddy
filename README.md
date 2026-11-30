@@ -17,7 +17,7 @@
   <a href="https://github.com/Buddy-MC/Buddy-Brain"><img alt="ui" src="https://img.shields.io/badge/UI-React%2019%20%2B%20Tauri%202-61DAFB?style=flat-square&logo=react&logoColor=white"></a>
   <a href="#架构"><img alt="msp" src="https://img.shields.io/badge/protocol-MSP%20%2F%20TCP%208766-36d6d0?style=flat-square"></a>
   <a href="https://github.com/Buddy-MC/MAPS-spec"><img alt="maps" src="https://img.shields.io/badge/MAPS-Draft%200.1-8957e5?style=flat-square"></a>
-  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-LGPL--3.0--only-2ea44f?style=flat-square"></a>
+  <a href="https://github.com/Buddy-MC/Buddy-Mod/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-LGPL--3.0--only-2ea44f?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -59,8 +59,22 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 | 仓库 | 角色 | 技术 | 从这里开始 |
 |---|---|---|---|
 | **[Buddy-Brain](https://github.com/Buddy-MC/Buddy-Brain)** | 大脑 / runtime / UI | TypeScript、Node 24、React 19、Tauri 2 | [Quickstart](#快速开始demo) |
-| **[Buddy-Mod](https://github.com/Buddy-MC/Buddy-Mod)** | 身体 / NeoForge 模组 | Java 21、NeoForge 1.21.1 | [构建模组](#真实模式minecraft--deepseek) |
+| **[Buddy-Mod](https://github.com/Buddy-MC/Buddy-Mod)** | 模组身体 / NeoForge | Java 21、NeoForge 1.21.1 | [构建模组](#真实模式minecraft--deepseek) |
+| **[buddy-mineflayer](https://github.com/Buddy-MC/buddy-mineflayer)** | 原版服务器身体 / 无头玩家 | Node、mineflayer、wasmoon | [原版服务器](docs/quickstart.md#3-原版服务器--mineflayer) |
 | **[MAPS-spec](https://github.com/Buddy-MC/MAPS-spec)** | 模组可玩性规范 | Markdown / JSON Schema | [阅读规范](https://github.com/Buddy-MC/MAPS-spec) |
+
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [Architecture](docs/architecture.md) | Brain / Hands、MSP、session、endpoint 与 companion |
+| [Quickstart](docs/quickstart.md) | demo、真实 Minecraft、mineflayer 三种启动方式 |
+| [Repository map](docs/repositories.md) | 每个仓库负责什么、边界在哪 |
+| [FAQ](docs/faq.md) | 常见问题与安全边界 |
+| [Media](docs/media.md) | banner、架构视频、logo、人物卡 |
+| [Roadmap](ROADMAP.md) | 当前 / 下一步 / 以后 |
+| [Contributing](CONTRIBUTING.md) | 改动该去哪个仓库、协议与测试要求 |
+| [Security](SECURITY.md) | MSP 默认无认证、密钥与漏洞报告 |
 
 ### Buddy-Brain
 
@@ -100,6 +114,7 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 flowchart LR
   UI["Tauri UI<br/>React 19"] <-- "HTTP + SSE :8790" --> R["Buddy-Brain runtime<br/>TypeScript"]
   R <-- "MSP/TCP :8766" --> M["Buddy-Mod client<br/>NeoForge 1.21.1"]
+  R <-- "MSP/TCP :8767<br/>alternate endpoint" --> MF["buddy-mineflayer<br/>vanilla server"]
   M --> B["fake player body<br/>seat / tasks / Lua"]
   R --> S["~/.buddy<br/>transcript / memory / plan"]
 ```
