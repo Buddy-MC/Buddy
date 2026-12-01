@@ -12,7 +12,7 @@
 
 - 门面仓库不放运行代码；这里只做总入口、架构和媒体。
 - Brain 不依赖 Mod 的源码，只依赖 MSP wire 格式。
-- Mod 与 Mineflayer 是两种可替换 Hands，不共享服务端实现。
+- Mod Hand、mineflayer 与规划中的 Native Client 是互补的可替换 Hands，不共享服务端实现。
 - MAPS 是模组对 Agent 的接口规范，不绑定 Buddy。
 
 ## 相关文档

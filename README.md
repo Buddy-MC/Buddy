@@ -54,7 +54,7 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 
 身体只负责“做”，大脑负责“想”和“记”。模组没有内置 LLM、API key、MCP server 或 provider UI。
 
-**Hands 是可替换的。** 不是每个任务都要装同一套身体：需要服务端模组逻辑就拿 NeoForge Hand，需要轻量原版客户端就拿 mineflayer，需要真实 GUI/客户端模组/截图就用 Native Client（规划中）。
+**Hands 是可替换的。** 不是每个任务都要装同一套身体：需要服务端模组逻辑就拿 Mod Hand，需要轻量原版客户端就拿 mineflayer，需要真实 GUI/客户端模组/截图就用 Native Client（规划中）。
 
 ## 仓库
 
@@ -67,27 +67,30 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 
 ## 需要什么，就拿什么 Hand
 
-同一个 Brain 可以换不同的身体。它们不是互斥的三套产品，而是三种能力面：
+三种 Hand 的区别，实际上是三个不同的技术取舍：
 
-| Hand | 形态 | 强项 | 不擅长 |
+- Mod Hand：模组能力强、资源开销相对较低，但需要服务端和客户端同时安装。
+- mineflayer：轻量、可以加入任意原版服务器，但不支持模组服务器。
+- Native Client：可以加入各种服务器，能截图，视觉效果最好，但资源占用较高。
+
+重新整理后的能力对比
+
+| 维度 | Mod Hand | Mineflayer | Native Client |
 |---|---|---|---|
-| **NeoForge Hand** | 服务端假玩家 + 模组 API | 模组注册表、方块/实体/容器、服务端逻辑、无 GPU | 客户端模组、真实 GUI、渲染/按键/截图 |
-| **mineflayer** | 原版协议 bot | 轻量、远程服务器、原版协议、不需要模组 | 客户端模组、GUI、渲染、模组服 |
-| **Native Client**（规划中） | 独立 Minecraft 客户端 + 客户端桥接 | 真实 GUI、客户端模组、JEI/EMI、按键、截图 | 重、吃 GPU/内存、账号/规则复杂 |
+| 原版服务器 | 视安装条件 | 支持 | 支持 |
+| 模组服务器 | 支持 | 不支持 | 支持 |
+| 模组服务端 API | 强 | 不支持 | 通过客户端桥接 |
+| 截图 | 不擅长 | 不擅长 | 支持 |
+| 视觉效果 | 有限 | 有限 | 最好 |
+| 资源开销 | 较低 | 较低 | 较高 |
+| 安装要求 | 服务端和客户端都安装 | 无需模组客户端 | 需要独立客户端 |
 
-选择方式：
-
-```text
-服务端机器/模组逻辑/自动化   → NeoForge Hand
-原版服务器/轻量远程         → mineflayer
-真实客户端/GUI/客户端模组   → Native Client
-```
+**Buddy 的设计哲学：One Brain, Multiple Hands. Use the right Hand for the right world.**
 
 不需要三种都装。  
 一个世界一个 active Hand；切换世界时就切换 Hand，不要求所有 Hand 同时在线。
 
-> Native Client 的设计记录在 Buddy-Brain 的 `plan/M17-native-client-hand.md`，尚未实现。  
-> 它不是用来操控你正在玩的客户端，而是独立实例、隐藏窗口、由 MSP 驱动。
+> Native Client 的设计记录在 Buddy-Brain 的 `plan/M17-native-client-hand.md`，尚未实现。
 
 ## 文档
 
@@ -154,7 +157,7 @@ flowchart LR
 - runtime **不直接读 Minecraft**，只通过 BodyFacade → MSP；
 - 一个 MSP endpoint 一个 MspLink；每只 Buddy 一个 session；
 - `sessionId = bodyId:companionId`，UI 用 `session_id` 路由多 Bot；
-- Hand 可以换：NeoForge / mineflayer / Native Client 是不同身体，不是不同 Brain；
+- Hand 可以换：Mod Hand / mineflayer / Native Client 是不同身体，不是不同 Brain；
 - 一个世界同一时间只保持一个 active Hand，避免两个世界互相抢 session。
 
 ## 快速开始（demo）

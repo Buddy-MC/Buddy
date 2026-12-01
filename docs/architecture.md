@@ -37,10 +37,31 @@ MSP 的 **node 是 endpoint 级**，不是每个 Agent 一个 node；companion U
 
 ## 一个 Brain，几个 Hands？
 
+三种 Hand 的区别，实际上是三个不同的技术取舍：
+
+- Mod Hand：模组能力强、资源开销相对较低，但需要服务端和客户端同时安装。
+- mineflayer：轻量、可以加入任意原版服务器，但不支持模组服务器。
+- Native Client：可以加入各种服务器，能截图，视觉效果最好，但资源占用较高。
+
+重新整理后的能力对比
+
+| 维度 | Mod Hand | Mineflayer | Native Client |
+|---|---|---|---|
+| 原版服务器 | 视安装条件 | 支持 | 支持 |
+| 模组服务器 | 支持 | 不支持 | 支持 |
+| 模组服务端 API | 强 | 不支持 | 通过客户端桥接 |
+| 截图 | 不擅长 | 不擅长 | 支持 |
+| 视觉效果 | 有限 | 有限 | 最好 |
+| 资源开销 | 较低 | 较低 | 较高 |
+| 安装要求 | 服务端和客户端都安装 | 无需模组客户端 | 需要独立客户端 |
+
+**Buddy 的设计哲学：One Brain, Multiple Hands. Use the right Hand for the right world.**
+
 当前 runtime 默认连 **一个 MSP endpoint**。Endpoint 是身体节点：
 
 - `Buddy-Mod` 一个客户端 = 一个节点；
 - `buddy-mineflayer` 一个进程 = 一个节点（默认 `:8767`）；
+- `Native Client` 是规划中的第三种身体；
 - 多个 Hands 同时接入属于部署扩展，不是 MSP 协议改动。
 
 ## 为什么模组里没有 LLM
