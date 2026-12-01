@@ -67,6 +67,10 @@ Tauri UI  ⇄  Buddy-Brain runtime  ⇄  MSP/TCP  ⇄  Buddy-Mod client  ⇄  fa
 
 ## 需要什么，就拿什么 Hand
 
+<p align="center">
+  <img src="assets/hands.png" alt="Buddy 三种 Hand：Mod Hand、Mineflayer、Native Client" width="820" />
+</p>
+
 三种 Hand 的区别，实际上是三个不同的技术取舍：
 
 - Mod Hand：模组能力强、资源开销相对较低，但需要服务端和客户端同时安装。

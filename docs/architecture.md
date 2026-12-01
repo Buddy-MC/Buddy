@@ -37,6 +37,8 @@ MSP 的 **node 是 endpoint 级**，不是每个 Agent 一个 node；companion U
 
 ## 一个 Brain，几个 Hands？
 
+![Buddy 三种 Hand](../assets/hands.png)
+
 三种 Hand 的区别，实际上是三个不同的技术取舍：
 
 - Mod Hand：模组能力强、资源开销相对较低，但需要服务端和客户端同时安装。
